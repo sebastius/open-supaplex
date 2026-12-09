@@ -1630,6 +1630,7 @@ int main(int argc, char *argv[])
             // loc_46F77:              //; CODE XREF: start+352j
             gIsGameBusy = 1;
             runLevel();
+            gIsGameRunning = 0; // port: back in the menus, arrows move the pointer again
             gIsSPDemoAvailableToRun = 0;
             if (gShouldExitGame != 0)
             {
